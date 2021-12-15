@@ -7,7 +7,11 @@ This is a repository that collects different examples of math solving with diffe
 Links:
 
 1- Description
+
 2- Guide Line
+
 3- How To Contribute
+
 4- Support Languages
+
 5- Future And Ideas
