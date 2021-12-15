@@ -6,7 +6,7 @@ This is a repository that collects different examples of math solving with diffe
 
 Links:
 
-1- Description
+1- [Description](Description)
 
 2- Guide Line
 
