@@ -8,10 +8,10 @@ Links:
 
 1- [Description](Description)
 
-2- [Guide Line](Guide Line)
+2- [Guide Line](Guide-Line)
 
-3- [How To Contribute](How To Contribute)
+3- [How To Contribute](How-To-Contribute)
 
-4- [Support Languages](Support Languages)
+4- [Support Languages](Support-Languages)
 
-5- [Future And Ideas](Future And Ideas)
+5- [Future And Ideas](Future-And-Ideas)
